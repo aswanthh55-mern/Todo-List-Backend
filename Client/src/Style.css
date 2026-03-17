@@ -1,0 +1,255 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(218, 196, 255);
+    /* animation-name: anim;
+    animation-duration: 1s;
+    animation-delay: 0;
+    animation-iteration-count: infinite; */
+}
+
+.a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: rgb(129, 255, 127); */
+    margin-top: 50px;
+}
+
+.head {
+    display: block;
+    background-color: rgba(66, 66, 66, 0.666);
+    border-radius: 9px;
+}
+
+.add {
+    height: 35px;
+    width: 50px;
+    background-color: rgb(2, 175, 2);
+}
+
+.hdmain {
+    box-shadow: 2px 2px 6px black;
+    width: 500px;
+    height: 60px;
+    margin-bottom: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 6px;
+    background-color: white;
+    margin-left: 20px;
+    margin-top: 30px;
+    margin-right: 20px;
+}
+
+.input_1 {
+    margin-left: 5px;
+    height: 30px;
+    width: 300px;
+    border: 0;
+    border-radius: 6px;
+    background-color: rgb(240, 239, 239);
+    font-size: 15px;
+    transition: background-color .5s;
+}
+
+input:focus {
+    background-color: rgb(49, 48, 48);
+    color: white;
+}
+
+.update {
+    height: 35px;
+    width: 60px;
+    background-color: rgb(8, 2, 175);
+}
+
+h3 {
+    font-family: sans-serif;
+    position: absolute;
+    margin-top: -20px;
+    margin-left: 20px;
+    color: white;
+}
+
+@keyframes anim {
+    0% {
+        background-image: linear-gradient(to bottom, blue, red, green, yellow);
+    }
+
+    25% {
+        background-image: linear-gradient(to left, blue, red, green, yellow);
+    }
+
+    50% {
+        background-image: linear-gradient(to to top, blue, red, green, yellow);
+    }
+
+    75% {
+        background-image: linear-gradient(to right, blue, red, green, yellow);
+    }
+}
+
+h1 {
+    font-family: sans-serif;
+    font-weight: 800;
+    font-size: 50px;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.z {
+    width: 540px;
+    background-color: rgba(66, 66, 66, 0.605);
+    border-radius: 9px;
+    margin-top: 20px;
+    margin-bottom: 60px;
+}
+
+.Z22 {
+    background-color: transparent;
+    color: white;
+    width: fit-content;
+    height: 30px;
+    border: 2px solid white;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+    border-radius: 0;
+    margin-right: 10px;
+
+}
+
+.Z22:focus {
+    border: 2px solid black;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+    border-radius: 0;
+}
+
+.Z2 {
+    width: 100%;
+    margin: 9px 20px;
+    display: flex;
+    justify-content: left;
+}
+
+.main {
+    box-shadow: 2px 2px 6px black;
+    width: 500px;
+    height: 60px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 6px;
+    background-color: white;
+    margin-left: 20px;
+    margin-top: 20px;
+    margin-right: 20px;
+    word-wrap: break-word;
+}
+
+.main2 {
+    box-shadow: 0 0 6px 2px rgb(221, 220, 220);
+    width: 500px;
+    height: 60px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 6px;
+    background-color: rgba(93, 93, 93, 0.649);
+    margin-left: 20px;
+    margin-top: 20px;
+    margin-right: 20px;
+    word-wrap: break-word;
+}
+
+.val {
+    margin-left: 5px;
+    font-size: 18px;
+    font-family: sans-serif;
+    text-transform: uppercase;
+}
+
+.val2 {
+    margin-left: 5px;
+    font-size: 18px;
+    text-decoration: line-through;
+    font-family: sans-serif;
+    text-transform: uppercase;
+}
+
+button {
+    margin-right: 5px;
+    border: 0;
+    color: white;
+    border-radius: 3px;
+}
+
+.bt1 {
+    height: 35px;
+    width: 80px;
+    background-color: rgb(2, 163, 2);
+    position: absolute;
+    margin-left: -86px;
+}
+
+.bt22 {
+    height: 35px;
+    width: 35px;
+    background-color: white;
+    border: 2px solid blue;
+}
+
+.bt2 {
+    height: 35px;
+    width: 35px;
+    background-color: blue;
+}
+
+.bt3 {
+    height: 35px;
+    width: 35px;
+    background-color: red;
+}
+
+i {
+    font-size: 17px;
+    margin-left: 0px;
+
+}
+
+/* .bt2:focus {
+    background-color: white;
+    border: 2px solid blue;
+} */
+.bt22 i {
+    color: blue;
+}
